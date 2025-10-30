@@ -1,11 +1,11 @@
 import React from 'react';
 import { useState } from 'react';
-import data from './data.js';
 import { Sun, Moon } from 'lucide-react';
 
 import './App.css';
 
 function App() {
+  const past = 'past';
   const [currentExpression, setCurrentExpression] = useState('');
   const [currentExpressionValue, setCurrentExpressionValue] = useState('');
   const [currentTheme, setCurrentTheme] = useState('dark');
