@@ -1,0 +1,111 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.foods-container {
+  width: 900px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.sold-out {
+  color: #888;
+}
+.food-card {
+  display: flex;
+  align-items: center;
+  transition: 0.3s all;
+}
+.food-card img {
+  border-radius: 2px;
+  width: 160px;
+}
+.food-card:hover {
+  scale: 1.1;
+}
+.sold-out img {
+  filter: grayscale();
+  opacity: 0.8;
+}
+.container {
+  width: 400px;
+  height: 600px;
+  border-radius: 1.4rem;
+  position: relative;
+  background-color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+  position: relative;
+}
+.app-theme {
+  border-radius: 20px;
+  margin: 0 auto;
+  display: flex;
+  width: 120px;
+  margin-top: 2rem;
+}
+.app-theme button.light {
+  background-color: #242424;
+  border-radius: 20px 0 0 20px;
+}
+.app-theme button.dark {
+  background-color: #242424;
+  border-radius: 0 20px 20px 0;
+}
+.expressions {
+  margin-top: 6rem;
+  position: absolute;
+  right: 2rem;
+}
+.expressions .currentExpression {
+  font-size: 1.6rem;
+}
+.expressions .currentValue {
+  margin-top: -0.8rem;
+  font-size: 3rem;
+}
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  .foods-container {
+    width: 600px;
+  }
+}
