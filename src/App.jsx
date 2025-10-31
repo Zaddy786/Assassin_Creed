@@ -5,7 +5,6 @@ import { Sun, Moon } from 'lucide-react';
 import './App.css';
 
 function App() {
-  const past = 'past';
   const [currentExpression, setCurrentExpression] = useState('');
   const [currentExpressionValue, setCurrentExpressionValue] = useState('');
   const [currentTheme, setCurrentTheme] = useState('dark');
@@ -13,6 +12,35 @@ function App() {
     <div className={`container ${currentTheme}`}>
       <Theme />
       <Expressions />
+      <Numpad />
+    </div>
+  );
+}
+function Numpad() {
+  return (
+    <div className="numpad">
+      <button>AC</button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button></button>
+      <button>
+        <RotateCcw />
+      </button>
+      <button></button>
+      <button></button>
+      <button></button>
     </div>
   );
 }
