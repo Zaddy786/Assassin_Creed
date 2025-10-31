@@ -74,6 +74,42 @@
   border: 2px solid #1a1a1a;
   position: relative;
 }
+.container.light-active {
+  background-color: white;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.app-theme.light-active > button {
+  background: rgba(255, 255, 255, 0.5);
+  color: rgba(0, 0, 0, 0.8);
+}
+.app-theme.light-active > button.light {
+  border-radius: 20px 0 0 20px;
+}
+.app-theme.light-active > button.dark {
+  border-radius: 0 20px 20px 0;
+}
+.numpad.light-active > button {
+  background: rgba(255, 255, 255, 0.5);
+  color: rgba(0, 0, 0, 0.8);
+}
+/*  */
+.app-theme.dark-active > button {
+  background-color: #242424;
+  color: white;
+}
+.app-theme.dark-active > button.dark {
+  border-radius: 0 20px 20px 0;
+}
+.app-theme.dark-active > button.light {
+  border-radius: 20px 0 0 20px;
+}
+.numpad.dark-active,
+.numpad.dark-active > button {
+  background-color: #242424;
+  color: white;
+}
+
 .app-theme {
   border-radius: 20px;
   margin: 0 auto;
@@ -81,14 +117,7 @@
   width: 120px;
   margin-top: 2rem;
 }
-.app-theme button.light {
-  background-color: #242424;
-  border-radius: 20px 0 0 20px;
-}
-.app-theme button.dark {
-  background-color: #242424;
-  border-radius: 0 20px 20px 0;
-}
+
 .expressions {
   margin-top: 6rem;
   position: absolute;
@@ -107,6 +136,12 @@
   grid-template-columns: repeat(4, 100px);
   position: absolute;
   bottom: 0;
+}
+.red-digit {
+  color: rgba(255, 68, 0, 0.485);
+}
+button.pink-digit {
+  color: hotpink;
 }
 @media screen and (max-width: 768px) {
   body {
