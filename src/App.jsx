@@ -18,6 +18,13 @@ function App() {
   const [currentExpression, setCurrentExpression] = useState('0');
   const [currentExpressionValue, setCurrentExpressionValue] = useState('0');
   const [currentTheme, setCurrentTheme] = useState('dark-active');
+  if (currentTheme === 'dark-active') {
+    document.body.style.backgroundColor = '#242424';
+  }
+  if (currentTheme === 'light-active') {
+    document.body.style.backgroundColor = 'whitesmoke';
+  }
+
   return (
     <div className={`container ${currentTheme}`}>
       <Theme currentTheme={currentTheme} setCurrentTheme={setCurrentTheme} />
@@ -45,7 +52,15 @@ function Numpad({
 }) {
   return (
     <div className={`numpad ${currentTheme}`}>
-      <button className="pink-digit">AC</button>
+      <button
+        className="pink-digit"
+        onClick={() => {
+          setCurrentExpression('0');
+          setCurrentExpressionValue('0');
+        }}
+      >
+        AC
+      </button>
       <button className="pink-digit">+/-</button>
       <button className="pink-digit">
         <Percent />
