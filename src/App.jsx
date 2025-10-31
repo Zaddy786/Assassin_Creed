@@ -15,29 +15,51 @@ import {
 import './App.css';
 
 function App() {
-  const [currentExpression, setCurrentExpression] = useState('');
-  const [currentExpressionValue, setCurrentExpressionValue] = useState('');
+  const [currentExpression, setCurrentExpression] = useState('0');
+  const [currentExpressionValue, setCurrentExpressionValue] = useState('0');
   const [currentTheme, setCurrentTheme] = useState('dark-active');
   return (
     <div className={`container ${currentTheme}`}>
       <Theme currentTheme={currentTheme} setCurrentTheme={setCurrentTheme} />
-      <Expressions currentTheme={currentTheme} />
-      <Numpad currentTheme={currentTheme} />
+      <Expressions
+        currentTheme={currentTheme}
+        currentExpression={currentExpression}
+        currentExpressionValue={currentExpressionValue}
+      />
+      <Numpad
+        currentTheme={currentTheme}
+        currentExpression={currentExpression}
+        currentExpressionValue={currentExpressionValue}
+        setCurrentExpression={setCurrentExpression}
+        setCurrentExpressionValue={setCurrentExpressionValue}
+      />
     </div>
   );
 }
-function Numpad({ currentTheme }) {
+function Numpad({
+  currentTheme,
+  currentExpression,
+  currentExpressionValue,
+  setCurrentExpression,
+  setCurrentExpressionValue,
+}) {
   return (
     <div className={`numpad ${currentTheme}`}>
       <button className="pink-digit">AC</button>
-      <button>+/-</button>
-      <button>
+      <button className="pink-digit">+/-</button>
+      <button className="pink-digit">
         <Percent />
       </button>
       <button>
         <Divide className="red-digit" />
       </button>
-      <button>7</button>
+      <button
+        onClick={() =>
+          setCurrentExpression((currentExpression) => currentExpression + '7')
+        }
+      >
+        7
+      </button>
       <button>8</button>
       <button>9</button>
       <button>
@@ -66,11 +88,15 @@ function Numpad({ currentTheme }) {
     </div>
   );
 }
-function Expressions({ currentTheme }) {
+function Expressions({
+  currentTheme,
+  currentExpression,
+  currentExpressionValue,
+}) {
   return (
     <div className={`expressions ${currentTheme}`}>
-      <div className="currentExpression">0</div>
-      <div className="currentValue">0</div>
+      <div className="currentExpression">{currentExpression}</div>
+      <div className="currentValue">{currentExpressionValue}</div>
     </div>
   );
 }

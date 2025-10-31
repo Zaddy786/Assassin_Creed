@@ -78,31 +78,38 @@
   background-color: white;
   color: rgba(0, 0, 0, 0.8);
 }
-
-.app-theme.light-active > button {
-  background: rgba(255, 255, 255, 0.5);
-  color: rgba(0, 0, 0, 0.8);
-}
+/* Dark Mode*/
 .app-theme.light-active > button.light {
+  background: whitesmoke;
+  color: rgba(0, 0, 0, 0.5);
   border-radius: 20px 0 0 20px;
 }
 .app-theme.light-active > button.dark {
+  background: whitesmoke;
+  color: rgba(0, 0, 0, 0.8);
   border-radius: 0 20px 20px 0;
 }
+.numpad.light-active {
+  background-color: whitesmoke;
+  border-radius: 20px;
+}
 .numpad.light-active > button {
-  background: rgba(255, 255, 255, 0.5);
+  background: whitesmoke;
   color: rgba(0, 0, 0, 0.8);
 }
-/*  */
-.app-theme.dark-active > button {
-  background-color: #242424;
-  color: white;
-}
+/* Dark Mode*/
 .app-theme.dark-active > button.dark {
+  background-color: #242424;
+  color: rgba(245, 245, 245, 0.509);
   border-radius: 0 20px 20px 0;
 }
 .app-theme.dark-active > button.light {
+  background-color: #242424;
+  color: white;
   border-radius: 20px 0 0 20px;
+}
+.numpad.dark-active {
+  border-radius: 20px;
 }
 .numpad.dark-active,
 .numpad.dark-active > button {
@@ -140,7 +147,7 @@
 .red-digit {
   color: rgba(255, 68, 0, 0.485);
 }
-button.pink-digit {
+.numpad button.pink-digit {
   color: hotpink;
 }
 @media screen and (max-width: 768px) {
